@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0A0A0A">
+  <title>Estilo Livre Store | Vista sua liberdade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="loader" id="loader">
+  <img src="data:image/webp;base64,LOGO_BASE64" alt="Estilo Livre">
+  <div class="loading-line"><span id="progress"></span></div>
+</div>
+
+<div class="announcement">
+  VISTA SUA LIBERDADE • FRETE GRÁTIS ACIMA DE R$ 299 • PIX COM DESCONTO • RETIRADA NA LOJA EM PALMAS-PR •
+</div>
+
+<header>
+  <a href="#inicio" class="brand">
+    <img src="data:image/webp;base64,LOGO_BASE64" alt="Estilo Livre Store">
+  </a>
+
+  <nav id="nav">
+    <a href="#produtos">Novidades</a>
+    <a href="#produtos" data-filter="Feminino">Feminino</a>
+    <a href="#produtos" data-filter="Masculino">Masculino</a>
+    <a href="#kits">Kits</a>
+    <a href="#drops">Drops</a>
+    <a href="#loja">A Loja</a>
+  </nav>
+
+  <div class="header-actions">
+    <button id="searchBtn">BUSCAR</button>
+    <button id="cartBtn">SACOLA (<span id="count">0</span>)</button>
+    <a href="#" id="whatsappHeader">WHATSAPP ↗</a>
+  </div>
+  <button class="mobile-menu" id="menuBtn">MENU</button>
+</header>
+
+<div class="search-panel" id="searchPanel">
+  <input id="searchInput" placeholder="O que você procura?">
+  <button id="closeSearch">FECHAR</button>
+</div>
+
+<main id="inicio">
+
+<section class="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <span>PALMAS — PARANÁ</span>
+    <h1>VISTA SUA<br><em>LIBERDADE.</em></h1>
+    <a href="#produtos" class="outline-btn">VER DROP ATUAL ↗</a>
+  </div>
+  <div class="hero-bottom">ESTILO LIVRE STORE · DROP 01</div>
+</section>
+
+<section class="intro">
+  <span>ESTILO LIVRE STORE</span>
+  <h2>Mais que vestir.<br><em>É sobre ser.</em></h2>
+  <p>Peças para quem constrói o próprio caminho. Encontre seu estilo, viva sua liberdade e leve um pouco de Palmas com você.</p>
+</section>
+
+<section class="products section" id="produtos">
+  <div class="section-heading">
+    <div>
+      <span>ESCOLHAS DA VEZ</span>
+      <h2>Novidades <em>e essenciais.</em></h2>
+    </div>
+  </div>
+
+  <div class="filters">
+    <button class="filter active" data-category="Todos">Todos</button>
+    <button class="filter" data-category="Masculino">Masculino</button>
+    <button class="filter" data-category="Feminino">Feminino</button>
+    <select id="sizeFilter">
+      <option value="">Tamanho</option>
+      <option>P</option><option>M</option>
+      <option>G</option><option>GG</option>
+    </select>
+    <select id="priceFilter">
+      <option value="">Todos os preços</option>
+      <option value="100">Até R$ 100</option>
+      <option value="200">Até R$ 200</option>
+      <option value="300">Até R$ 300</option>
+    </select>
+  </div>
+
+  <div class="product-grid" id="productGrid"></div>
+</section>
+
+<section class="drop" id="drops">
+  <div class="drop-image"></div>
+  <div class="drop-content">
+    <span>ESTILO LIVRE APRESENTA</span>
+    <h2>DROP 01<br><em>LIBERDADE.</em></h2>
+    <p>Uma seleção pensada para acompanhar seu ritmo e expressar sua identidade.</p>
+    <a href="#kits" class="outline-btn">EXPLORAR KITS ↗</a>
+  </div>
+</section>
+
+<section class="section" id="kits">
+  <span>COMBINAÇÕES PRONTAS</span>
+  <h2>Seu estilo.<br><em>Seu conjunto.</em></h2>
+
+  <div class="kit-grid">
+    <article class="kit">
+      <div class="kit-photo">FOTO DO KIT 01</div>
+      <span>KIT 01</span>
+      <h3>Essencial</h3>
+      <p>Camiseta + boné.</p>
+      <strong>R$ 149,90</strong>
+      <button data-kit="Kit Essencial">MONTAR MEU KIT NO WHATSAPP ↗</button>
+    </article>
+
+    <article class="kit">
+      <div class="kit-photo">FOTO DO KIT 02</div>
+      <span>KIT 02</span>
+      <h3>Street</h3>
+      <p>Camiseta + bermuda.</p>
+      <strong>R$ 199,90</strong>
+      <button data-kit="Kit Street">MONTAR MEU KIT NO WHATSAPP ↗</button>
+    </article>
+
+    <article class="kit">
+      <div class="kit-photo">FOTO DO KIT 03</div>
+      <span>KIT 03</span>
+      <h3>Completo</h3>
+      <p>Uma composição completa.</p>
+      <strong>R$ 269,90</strong>
+      <button data-kit="Kit Completo">MONTAR MEU KIT NO WHATSAPP ↗</button>
+    </article>
+  </div>
+
+  <div class="benefits">
+    <div><h3>Como seu pedido chega</h3><p>Entrega para todo o Brasil ou retirada na loja.</p></div>
+    <div><h3>Frete grátis</h3><p>Em compras acima de R$ 299.</p></div>
+    <div><h3>Trocas</h3><p>Consulte nossa política de trocas.</p></div>
+  </div>
+</section>
+
+<section class="community section">
+  <span>GENTE DE VERDADE · ESTILO DE VERDADE</span>
+  <h2>Usado por quem <em>vive.</em></h2>
+  <div class="community-grid">
+    <div>FOTO DE CLIENTE 01</div>
+    <div>FOTO DE CLIENTE 02</div>
+    <div>FOTO DE CLIENTE 03</div>
+    <div>FOTO DE CLIENTE 04</div>
+    <div>FOTO DE CLIENTE 05</div>
+    <div>FOTO DE CLIENTE 06</div>
+  </div>
+</section>
+
+<section class="store section" id="loja">
+  <div class="store-photo">FOTO DA LOJA FÍSICA</div>
+  <div>
+    <span>NOSSA CASA</span>
+    <h2>A loja <em>real.</em></h2>
+    <h3>Somos de Palmas.<br>Não somos só internet.</h3>
+    <p>Rua Dr. Bernardo Ribeiro Viana, 791<br>Palmas — Paraná, Brasil.</p>
+    <a class="outline-btn" target="_blank"
+      href="https://www.google.com/maps/search/?api=1&query=Rua+Dr+Bernardo+Ribeiro+Viana+791+Palmas+PR">
+      COMO CHEGAR ↗
+    </a>
+  </div>
+</section>
+
+<section class="section instagram">
+  <span>ACOMPANHE O MOVIMENTO</span>
+  <h2>Estilo Livre <em>no Instagram.</em></h2>
+  <a href="https://www.instagram.com/estilolivrestore____/" target="_blank">@estilolivrestore____ ↗</a>
+  <div class="instagram-grid">
+    <div>FOTO 01</div><div>FOTO 02</div><div>FOTO 03</div>
+    <div>FOTO 04</div><div>FOTO 05</div><div>FOTO 06</div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <img src="data:image/webp;base64,LOGO_BASE64" alt="Estilo Livre Store">
+  <p>VISTA SUA LIBERDADE.</p>
+  <div class="footer-links">
+    <a href="#produtos">Produtos</a>
+    <a href="#kits">Kits</a>
+    <a href="#loja">Nossa loja</a>
+    <a href="https://www.instagram.com/estilolivrestore____/">Instagram</a>
+    <a href="#" id="whatsappFooter">WhatsApp</a>
+  </div>
+  <p>Pix · Cartão · Entrega para todo Brasil · Retirada na loja</p>
+  <small>© 2026 ESTILO LIVRE STORE · PALMAS — PR</small>
+  <small>CNPJ: [INSERIR CNPJ]</small>
+</footer>
+
+<aside class="cart" id="cart">
+  <div class="cart-header">
+    <h2>Sua sacola</h2>
+    <button id="closeCart">FECHAR ×</button>
+  </div>
+  <div id="cartItems"></div>
+  <div class="cart-footer">
+    <strong>Subtotal: <span id="total">R$ 0,00</span></strong>
+    <button id="checkout">FINALIZAR PEDIDO ↗</button>
+  </div>
+</aside>
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
